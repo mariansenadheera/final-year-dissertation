@@ -1,6 +1,3 @@
-# final-year-dissertation
-Final-year undergraduate research project – Research documentation, source code, experiments, data processing and software implementation.
-
 # Evaluating a Fine-Tuned Geospatial Foundation Model for Land Surface Temperature Prediction in Colombo
 
 ## Project Overview
